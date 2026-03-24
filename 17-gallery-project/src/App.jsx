@@ -23,7 +23,7 @@ const App = () => {
     // axios.delete()
 
 
-    const response =await axios.get(`https://picsum.photos/v2/list?page=${index}&limit=10`)
+    const response =await axios.get(`https://picsum.photos/v2/list?page=${index}&limit=100`)
       setUserData(response.data)
       // console.log(response.data);
   }

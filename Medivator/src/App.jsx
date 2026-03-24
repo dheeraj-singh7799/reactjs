@@ -1,12 +1,10 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Login from "./Pages/auth/Login";
 import Register from "./Pages/auth/Register";
-
 import PatientDashboard from "./Pages/dashboards/PatientDashboard";
 import DoctorDashboard from "./Pages/dashboards/DoctorDashboard";
 import PharmacyDashboard from "./Pages/dashboards/PharmacyDashboard";
 import AdminDashboard from "./Pages/dashboards/AdminDashboard";
-
 import SymptomChecker from "./Pages/patient/SymptomChecker";
 import VideoConsultation from "./Pages/patient/VideoConsultation";
 
